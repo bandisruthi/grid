@@ -1,0 +1,70 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        *{
+             background-color: black;
+        }
+        .parent{
+            padding:10px;
+           
+            display:grid;
+            grid-template-columns:repeat(5,1fr);
+             grid-template-rows: repeat(4,180px); 
+            column-gap: 20px;
+            row-gap: 10px;
+        }
+        .child1{
+            background-color:rgb(244, 126, 83);
+        }
+         .child2{
+            background-color:sandybrown; 
+        }
+         .child3{
+            background-color:rgb(180, 239, 180);    
+        }
+         .child4{
+            background-color:rgb(115, 239, 115);
+        }
+         .child5{
+            background-color:green;
+        }
+        .child6{
+            background-color:sandybrown;
+        }
+        .child7{
+            background-color:rgb(244, 126, 83);
+        }
+         .child8{
+            background-color:rgb(251, 118, 70); 
+            grid-column:3/6;
+        }
+         .child9{
+            background-color:rgb(180, 239, 180);   
+            grid-column: 1/6; 
+        }
+    </style>
+    </head>
+<body>
+        <a href="./task.html">Back To Home</a>
+    <div class="parent">
+        <div class="child1"></div>
+        <div class="child2"></div>
+        <div class="child3"></div>
+        <div class="child4"></div>
+        <div class="child5"></div>
+        <div class="child6"></div>
+        <div class="child7"></div>
+        <div class="child8"></div>
+        <div class="child9"></div>
+    
+       
+    </div>
+
+
+    
+</body>
+</html>
